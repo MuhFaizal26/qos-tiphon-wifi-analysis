@@ -2,8 +2,6 @@
 
 Measuring **throughput, delay, jitter, and packet loss** of the `@net-unsri-new` Wi-Fi network in the Universitas Sriwijaya (Indralaya) library during 4K YouTube streaming, and classifying the results with the **TIPHON** standard.
 
-**Author:** [Your Name] | **Course:** Computer Networks (Jarkom) | **Program:** [Study Program]
-
 ## Overview
 
 | Item | Detail |
